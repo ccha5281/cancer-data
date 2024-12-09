@@ -1,0 +1,12 @@
+Insert into Cancer.cancerType (cancerID, cancerName) values (1,'Breast Cancer');
+Insert into Cancer.cancerType (cancerID, cancerName) values (2,'Cervical Cancer');
+Insert into Cancer.cancerType (cancerID, cancerName) values (3,'Colorectal Cancer');
+Insert into Cancer.cancerType (cancerID, cancerName) values (4,'Kidney Cancer');
+Insert into Cancer.cancerType (cancerID, cancerName) values (5,'Liver Cancer');
+Insert into Cancer.cancerType (cancerID, cancerName) values (6,'Lung Cancer');
+Insert into Cancer.cancerType (cancerID, cancerName) values (7,'Skin Cancer');
+Insert into Cancer.cancerType (cancerID, cancerName) values (8,'Pancreatic Cancer');
+Insert into Cancer.cancerType (cancerID, cancerName) values (9,'Prostate Cancer');
+Insert into Cancer.cancerType (cancerID, cancerName) values (10,'Testicular Cancer');
+Insert into Cancer.cancerType (cancerID, cancerName) values (11,'Thyroid Cancer');
+Insert into Cancer.cancerType (cancerID, cancerName) values (12,'Stomach Cancer');
